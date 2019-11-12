@@ -16,3 +16,12 @@ The differences in the levels are an extra vehicle in each lane per level and a 
 
 ## Final Product
  We were unable to finish the scoreboard functionality, so our final product is around the end of part 2.
+
+# Completed
+## New vehicle
+## Sound effects
+## Multiple levels
+## Power-up bonus time
+## Frog movement and animation
+## Power up
+## Play again
